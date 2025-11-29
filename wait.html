@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Login</title>
+
+    <!-- Auth0 Lock CDN -->
+    <script src="https://cdn.auth0.com/js/lock/11.34/lock.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Login to My Website</h2>
+<button onclick="showLogin()">Login</button>
+
+<script>
+    var lock = new Auth0Lock(
+        "bqYhLWpqZOgBtuq8n7qiYIzPLP2UHxOf",   // Your client ID
+        "dev-h4kwh2pdybyys80s.us.auth0.com"   // Your domain
+    );
+
+    function showLogin() {
+        lock.show();
+    }
+</script>
+
+</body>
+</html>
